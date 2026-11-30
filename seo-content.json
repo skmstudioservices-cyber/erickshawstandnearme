@@ -1,0 +1,69 @@
+{
+  "origin": "https://erickshawstandnearme.pages.dev",
+  "siteName": "E-Rickshaw Stands Near Me",
+  "slug": "e-rickshaw-stand-and-ride-safety-guide",
+  "categoryLabel": "e-rickshaw stand",
+  "kicker": "Local transport and ride planning",
+  "title": "Finding an E-Rickshaw Stand: Routes, Fares, Safety and Passenger Checks",
+  "description": "Plan a local e-rickshaw ride with checks for route, fare, vehicle condition, passenger capacity, pickup points and safe boarding.",
+  "intro": "An e-rickshaw stand listing helps you find a pickup area, but route, fare and availability can change by time and locality. Confirm the destination and agreed fare before boarding, and follow local transport rules and safety guidance.",
+  "guideCardTitle": "E-rickshaw guide: pickup, fare and passenger safety",
+  "guideCardDescription": "Check route, agreed fare and boarding conditions before starting a local trip.",
+  "sections": [
+    {
+      "heading": "Confirm route, pickup point and fare",
+      "body": "A stand may serve fixed local routes, short feeder trips or flexible point-to-point journeys. Ask where the vehicle is going, whether it will stop at your destination and whether the fare is per passenger or for the whole vehicle. Agree the fare and any luggage arrangement before boarding.",
+      "points": [
+        "Confirm the exact destination and main landmarks.",
+        "Ask whether the fare is per person or per trip.",
+        "Check whether the vehicle is shared and which stops it will make.",
+        "Avoid paying an unknown advance through an unverified link."
+      ]
+    },
+    {
+      "heading": "Check vehicle and passenger safety",
+      "body": "Board and exit from the designated side where possible, keep hands and belongings inside the vehicle and do not travel in an overloaded vehicle. Check that the vehicle appears roadworthy and that the driver is willing to follow safe boarding and traffic rules. If a ride feels unsafe, do not board.",
+      "points": [
+        "Do not exceed the vehicle's permitted passenger capacity.",
+        "Keep children seated and supervised during the ride.",
+        "Avoid standing on steps or hanging from the vehicle.",
+        "Use a clearly identified, lawful pickup point where available."
+      ]
+    },
+    {
+      "heading": "Know the local transport context",
+      "body": "E-rickshaw services and permitted routes are regulated locally and may differ between cities. For route restrictions, registration or permit questions, consult the local transport authority. A map pin may show a common waiting area but does not verify that every driver at that point is authorised or that a ride is available.",
+      "points": [
+        "Check local transport rules for route and permit information.",
+        "Confirm the pickup point with the driver before leaving your current location.",
+        "Keep a note of vehicle details for a trip where appropriate.",
+        "Report unsafe driving or an incorrect stand listing through the relevant official channel."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are e-rickshaws available on every route?",
+      "a": "No. Permitted routes and service patterns vary by city and local transport rules. Ask the driver to confirm the destination and whether the ride is shared."
+    },
+    {
+      "q": "How should I agree on an e-rickshaw fare?",
+      "a": "Confirm whether the fare is per passenger or per vehicle, the destination and any luggage charge before boarding. Local fare rules may apply."
+    },
+    {
+      "q": "How many passengers can travel in an e-rickshaw?",
+      "a": "Follow the vehicle's permitted capacity and local rules. Do not travel in an overloaded vehicle or stand on exterior steps."
+    },
+    {
+      "q": "Does a map listing verify that a driver is authorised?",
+      "a": "No. A map pin identifies a reported stand location; it does not certify a driver, permit, vehicle condition or live availability."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Parivahan Sewa",
+      "url": "https://parivahan.gov.in/",
+      "note": "Official transport and vehicle service information."
+    }
+  ]
+}
