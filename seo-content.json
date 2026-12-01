@@ -65,5 +65,66 @@
       "url": "https://parivahan.gov.in/",
       "note": "Official transport and vehicle service information."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "e-rickshaw-stand-boarding-fare-and-passenger-safety",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "e-rickshaw stand",
+      "title": "E-Rickshaw Stand Guide: Boarding, Fare Clarity and Passenger Safety",
+      "description": "A practical guide to finding a suitable e-rickshaw pickup point, agreeing the fare, checking the route and boarding safely.",
+      "intro": "An e-rickshaw stand pin can help you find a pickup area, but it cannot confirm vehicle availability, route, fare or current operating rules. Use designated pickup points where possible and agree the destination and fare before starting the trip.",
+      "sections": [
+        {
+          "heading": "Choose a suitable boarding point",
+          "body": "Pickup points may serve particular neighbourhoods, markets or transit connections. Confirm that the stand is on the correct side of the road and that vehicles serve your destination. Avoid boarding from unsafe or obstructive locations, even when a map pin appears close.",
+          "points": [
+            "Check the exact pickup point and destination served.",
+            "Use designated stands or safe legal pickup areas.",
+            "Avoid boarding from the middle of a traffic lane."
+          ]
+        },
+        {
+          "heading": "Agree the fare and route before departure",
+          "body": "Fare arrangements can vary by locality, distance, shared or private ride and local regulation. Ask the driver to confirm the fare and whether the ride is shared before boarding. For a longer or unfamiliar route, agree on the destination landmark and use a map to follow the journey.",
+          "points": [
+            "Confirm the total fare and payment method before starting.",
+            "Ask whether the ride is shared and where it will stop.",
+            "Agree on the destination and route for unfamiliar trips."
+          ]
+        },
+        {
+          "heading": "Check passenger capacity and safety",
+          "body": "Use only a vehicle that appears roadworthy and has space within its permitted passenger capacity. Keep hands and belongings inside, use available restraints and avoid overloading. If the driver proposes an unsafe route or excessive passenger load, decline the trip and choose another option.",
+          "points": [
+            "Do not accept overloading or unsafe seating arrangements.",
+            "Keep belongings secure and avoid obstructing the driver.",
+            "Use another vehicle if the condition or route feels unsafe."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Does an e-rickshaw stand listing show live availability?",
+          "a": "No. Vehicle availability and operating hours change. Confirm with the stand or use the location as a pickup-area reference."
+        },
+        {
+          "q": "Should I agree on the fare before boarding?",
+          "a": "Yes. Confirm the total fare, whether the ride is shared and the destination before beginning the trip."
+        },
+        {
+          "q": "Can every e-rickshaw carry the same number of passengers?",
+          "a": "No. Capacity and local rules depend on the vehicle and jurisdiction. Do not accept a trip that appears overloaded or unsafe."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Parivahan Sewa",
+          "url": "https://parivahan.gov.in/",
+          "note": "Official transport and vehicle service information."
+        }
+      ]
+    }
   ]
 }
